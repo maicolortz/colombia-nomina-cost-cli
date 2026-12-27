@@ -1,0 +1,10 @@
+{
+  "baseSalary": 2800000,
+  "smmlv": 1750905,
+  "auxTransporte": 249095,
+  "arlLevel": "I",
+  "ley1607Exempt": true,
+  "includeAuxWhenEligible": true,
+  "liqDaysTotal": 360,
+  "liqDaysSemester": 180
+}

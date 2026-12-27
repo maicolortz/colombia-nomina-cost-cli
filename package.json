@@ -1,0 +1,35 @@
+{
+  "name": "colombia-nomina-cost-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js (ESM) CLI calculating Colombia 2026 employer payroll cost, Ley 1607 exemption, ARL levels I-V, worker deductions, FSP, and contract liquidation strictly in COP.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "colombia-nomina-cost-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "colombia",
+    "nomina",
+    "prestaciones",
+    "liquidacion",
+    "ley-1607",
+    "cop",
+    "smmlv",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/calculadora-nomina-prestaciones-co/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/colombia-nomina-cost-cli.git"
+  },
+  "dependencies": {}
+}
